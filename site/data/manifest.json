@@ -1,8 +1,8 @@
 {
  "name": "Global Seismicity Atlas",
- "version": "0.6.1",
- "generated_utc": "2026-11-25T10:33:49Z",
- "data_cutoff_utc": "2026-11-25",
+ "version": "0.6.2",
+ "generated_utc": "2026-12-03T04:09:21Z",
+ "data_cutoff_utc": "2026-12-03",
  "coverage": {
   "iscgem": [
    "1904-04-04 10:02:34.560000+00:00",
@@ -10,7 +10,7 @@
   ],
   "comcat": [
    "1973-01-01 03:46:09.800000+00:00",
-   "2026-11-24 23:29:55.097000+00:00"
+   "2026-12-02 23:47:31.948000+00:00"
   ]
  },
  "disclaimer": "Catalogue statistics for research and education. Not an earthquake forecast and not an official seismic hazard map.",
@@ -132,12 +132,12 @@
  },
  "files": {
   "events_m5.json": {
-   "bytes": 7507318,
-   "sha256": "04fcc9e425a35448b0b8a879aa0d5d46b55f9131ab78d0fc3577c2e8ed646064"
+   "bytes": 7510806,
+   "sha256": "53b8c98e164d371b6eda666731ecee1fa1c56bf1d3b8ff9411ae25f0c1c33bff"
   },
   "events_m6.json": {
-   "bytes": 706838,
-   "sha256": "b45bde0d7896c309a5f8006a4684365287b930b8f8e32d6d68af5b7ccc964499"
+   "bytes": 706975,
+   "sha256": "5fd93493dbd69c0b3381e2a087517201bfc5e3db9b963a7494f1b79edf012557"
   },
   "global.json": {
    "bytes": 21626,
@@ -148,16 +148,16 @@
    "sha256": "72f8837ffc8e9aee391cd663744ddb8341a90f4f3dc5ed595ecfdb3d20126a01"
   },
   "rating.json": {
-   "bytes": 238130,
-   "sha256": "554ae0f20e9ed066cff0db798a20aa8cd8765ead1903e9246068e07c94e38cea"
+   "bytes": 238226,
+   "sha256": "769651ce29838017240e91090898d573d7f78cc0857e49546f16d5fe2f8bd436"
   },
   "sequences.json": {
-   "bytes": 56466,
-   "sha256": "57ea1916bfaa6fbd480fff82407c81ae6ca98e1af5cfc9e29f3697ffa2a23d2a"
+   "bytes": 56506,
+   "sha256": "c5db1186eecf853e8ac2abab904e939328afe679201d0be910d0415646c6344e"
   },
   "cells.geojson": {
-   "bytes": 1485828,
-   "sha256": "676fe227a2d3ed6253ade986740058ac9338946a60a08aea0c2b89c83f52ac93"
+   "bytes": 1486340,
+   "sha256": "b25f4b594330fc5d45ab2207d58c129d9909b3aa2ca4d4a657406688b51dedc2"
   },
   "coastline.geojson": {
    "bytes": 384300,
@@ -173,24 +173,24 @@
   }
  },
  "cell_detail_files": {
-  "count": 1289,
-  "bytes": 2572387
+  "count": 1290,
+  "bytes": 2573387
  },
  "events": {
   "events_m6.json": {
-   "n": 15007,
+   "n": 15010,
    "src_counts": {
     "0": 7134,
     "1": 7127,
-    "2": 746
+    "2": 749
    }
   },
   "events_m5.json": {
-   "n": 162148,
+   "n": 162224,
    "src_counts": {
     "0": 58655,
     "1": 15485,
-    "2": 88008
+    "2": 88084
    }
   }
  }

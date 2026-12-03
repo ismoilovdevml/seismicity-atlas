@@ -74,7 +74,7 @@
   {
    "time": "2004-12-26",
    "mag": 9.1,
-   "place": "2004 Sumatra - Andaman Islands Earthquake",
+   "place": "2004 Great Sumatra-Andaman Islands Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -159,7 +159,7 @@
   {
    "time": "2001-06-23",
    "mag": 8.4,
-   "place": "6 km SSW of Atico, Peru",
+   "place": "2001 Arequipa, Peru Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -176,7 +176,7 @@
   {
    "time": "2007-09-12",
    "mag": 8.4,
-   "place": "122 km SW of Bengkulu, Indonesia",
+   "place": "2007 Bengkulu Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -193,7 +193,7 @@
   {
    "time": "1994-10-04",
    "mag": 8.3,
-   "place": "48 km E of Shikotan, Russia",
+   "place": "1994 Hokkaido Toho-oki Earthquake (1994 East off Hokkaido Earthquake)",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -244,7 +244,7 @@
   {
    "time": "2015-09-16",
    "mag": 8.3,
-   "place": "48 km W of Illapel, Chile",
+   "place": "2015 Illapel Earthquake, Chile",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -261,7 +261,7 @@
   {
    "time": "1994-06-09",
    "mag": 8.2,
-   "place": "55 km NNW of Reyes, Bolivia",
+   "place": "1994 Bolivia Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -278,7 +278,7 @@
   {
    "time": "2014-04-01",
    "mag": 8.2,
-   "place": "93 km NW of Iquique, Chile",
+   "place": "2014 Iquique, Chile Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -482,7 +482,7 @@
   {
    "time": "1995-07-30",
    "mag": 8.0,
-   "place": "36 km NNE of Antofagasta, Chile",
+   "place": "1995 Antofagasta, Chile Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -550,7 +550,7 @@
   {
    "time": "2007-08-15",
    "mag": 8.0,
-   "place": "41 km SW of San Vicente de Ca\u00f1ete, Peru",
+   "place": "2007 Pisco, Peru Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
@@ -584,7 +584,7 @@
   {
    "time": "2019-05-26",
    "mag": 8.0,
-   "place": "78 km NE of Navarro, Peru",
+   "place": "2019 Northern Peru Earthquake",
    "pre_5y_b": null,
    "pre_1y_b": null,
    "post_0_30d_b": null,
