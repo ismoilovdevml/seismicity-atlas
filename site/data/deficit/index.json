@@ -1,8 +1,8 @@
 {
  "layer": "seismic deficit (pilot: Tien Shan)",
- "version": "0.6.2",
- "data_cutoff_utc": "2026-12-03",
- "generated_utc": "2026-12-03T04:11:04Z",
+ "version": "0.6.3",
+ "data_cutoff_utc": "2027-01-02",
+ "generated_utc": "2027-01-02T11:50:17Z",
  "disclaimer": "Not a forecast and not a hazard map. The ratio compares about 120 years of earthquakes with a few decades of geodetic strain; recurrence times of the largest Tien Shan earthquakes are centuries or longer, part of the strain may be released aseismically, and full seismic coupling is an assumption. A low ratio is not evidence that an earthquake is due.",
  "licence": {
   "data": "CC BY-SA 4.0 (derived from ISC-GEM CC BY-SA 3.0 and the strain-rate models CC BY 4.0)"
@@ -104,7 +104,7 @@
    "mw_min": 5.8,
    "years": [
     1976,
-    2026
+    2027
    ]
   },
   "corner_mw": [
@@ -160,9 +160,9 @@
    },
    "length_km": 1870.0,
    "u_seis_ours_mm_yr": {
-    "lo": 10.357506712715471,
-    "med": 13.268740689821895,
-    "hi": 17.873055752398322
+    "lo": 10.346744999976028,
+    "med": 13.27421403223287,
+    "hi": 17.85977508054401
    },
    "u_geod_ours_mm_yr": {
     "lo": 8.220226090924344,
@@ -170,14 +170,14 @@
     "hi": 10.109934964779312
    },
    "r_obs_iscgem": {
-    "lo": 1.0630453587804591,
-    "med": 1.4163513800840755,
-    "hi": 2.002281973956461
+    "lo": 1.061701147760635,
+    "med": 1.4154047482274124,
+    "hi": 1.9948437179248433
    },
    "r_obs_with_mg2000_moments": {
-    "lo": 0.5374063735434761,
-    "med": 0.7160148459774942,
-    "hi": 1.0122231243922288
+    "lo": 0.5366909682921395,
+    "med": 0.7154884841687341,
+    "hi": 1.0083954499086125
    },
    "ms_obs_with_mg2000_moments": 1.53e+19
   }
@@ -205,16 +205,16 @@
    "mg_hi": 2.84e+19,
    "ms_tgr": 1.66e+19,
    "ms_tgr_lo": 5.78e+18,
-   "ms_tgr_hi": 5.03e+19,
+   "ms_tgr_hi": 5.02e+19,
    "r_obs": 1.42,
    "r_obs_lo": 0.905,
-   "r_obs_hi": 9.28,
-   "r_tgr": 0.782,
+   "r_obs_hi": 9.27,
+   "r_tgr": 0.781,
    "r_tgr_lo": 0.261,
    "r_tgr_hi": 2.49,
-   "r_obs_x1": 0.904,
-   "p_full": 0.82,
-   "p_half": 0.97,
+   "r_obs_x1": 0.903,
+   "p_full": 0.81,
+   "p_half": 0.98,
    "mc_bal": 8.29,
    "unbal": 0.025,
    "over": 0.0,
@@ -232,23 +232,23 @@
    "models": [
     "ou2026"
    ],
-   "ms_obs": 6.08e+18,
-   "mg": 6.63e+18,
+   "ms_obs": 6.07e+18,
+   "mg": 6.64e+18,
    "mg_lo": 4.93e+18,
    "mg_hi": 8.48e+18,
-   "ms_tgr": 6.55e+18,
-   "ms_tgr_lo": 2.03e+18,
-   "ms_tgr_hi": 2.09e+19,
-   "r_obs": 0.917,
-   "r_obs_lo": 0.523,
-   "r_obs_hi": 16.4,
-   "r_tgr": 0.996,
-   "r_tgr_lo": 0.299,
-   "r_tgr_hi": 3.31,
-   "r_obs_x1": 0.561,
+   "ms_tgr": 6.5e+18,
+   "ms_tgr_lo": 2.04e+18,
+   "ms_tgr_hi": 2.13e+19,
+   "r_obs": 0.915,
+   "r_obs_lo": 0.526,
+   "r_obs_hi": 16.1,
+   "r_tgr": 0.992,
+   "r_tgr_lo": 0.301,
+   "r_tgr_hi": 3.35,
+   "r_obs_x1": 0.559,
    "p_full": 0.69,
-   "p_half": 0.88,
-   "mc_bal": 8.09,
+   "p_half": 0.89,
+   "mc_bal": 8.11,
    "unbal": 0.019,
    "over": 0.0,
    "cov_min": 0.75
@@ -271,22 +271,22 @@
    ],
    "ms_obs": 1.29e+19,
    "mg": 8.29e+18,
-   "mg_lo": 6.01e+18,
-   "mg_hi": 1.1e+19,
-   "ms_tgr": 8.05e+18,
-   "ms_tgr_lo": 2.57e+18,
-   "ms_tgr_hi": 2.52e+19,
+   "mg_lo": 6.04e+18,
+   "mg_hi": 1.09e+19,
+   "ms_tgr": 8.06e+18,
+   "ms_tgr_lo": 2.61e+18,
+   "ms_tgr_hi": 2.48e+19,
    "r_obs": 1.55,
-   "r_obs_lo": 0.575,
-   "r_obs_hi": 5.72,
-   "r_tgr": 0.981,
-   "r_tgr_lo": 0.303,
-   "r_tgr_hi": 3.2,
+   "r_obs_lo": 0.569,
+   "r_obs_hi": 5.58,
+   "r_tgr": 0.983,
+   "r_tgr_lo": 0.305,
+   "r_tgr_hi": 3.21,
    "r_obs_x1": 0.228,
-   "p_full": 0.84,
+   "p_full": 0.85,
    "p_half": 0.97,
-   "mc_bal": 8.11,
-   "unbal": 0.021,
+   "mc_bal": 8.1,
+   "unbal": 0.018,
    "over": 0.0,
    "cov_min": 0.93
   },
@@ -310,18 +310,18 @@
    "mg_lo": 2.93e+18,
    "mg_hi": 5.16e+18,
    "ms_tgr": 2.23e+18,
-   "ms_tgr_lo": 5.11e+17,
-   "ms_tgr_hi": 8.64e+18,
+   "ms_tgr_lo": 5.1e+17,
+   "ms_tgr_hi": 8.43e+18,
    "r_obs": 2.86,
-   "r_obs_lo": 1.21,
-   "r_obs_hi": 21.0,
-   "r_tgr": 0.566,
+   "r_obs_lo": 1.2,
+   "r_obs_hi": 20.8,
+   "r_tgr": 0.564,
    "r_tgr_lo": 0.125,
-   "r_tgr_hi": 2.23,
+   "r_tgr_hi": 2.25,
    "r_obs_x1": 0.694,
    "p_full": 0.95,
    "p_half": 0.98,
-   "mc_bal": 8.55,
+   "mc_bal": 8.53,
    "unbal": 0.062,
    "over": 0.0,
    "cov_min": 0.98
@@ -330,11 +330,11 @@
  "files": {
   "regions.geojson": {
    "what": "one polygon per region",
-   "bytes": 3101
+   "bytes": 3099
   },
   "cells.geojson": {
    "what": "one polygon per H3 resolution-2 cell",
-   "bytes": 7198
+   "bytes": 7190
   }
  }
 }
